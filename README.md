@@ -21,7 +21,7 @@
   <p align="center">
     A curated directory of AI coding agent harnesses, MCP servers, SKILL.md ecosystems, memory layers, code graphs, agent browsers, sandboxes, and local inference engines.
     <br />
-    <strong>340 curated resources across 12 categories</strong>
+    <strong>344 curated resources across 12 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-agent-stack/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -52,7 +52,7 @@
       <ul>
         <li><a href="#coding-agents-harnesses">🤖 Coding Agents & Harnesses (77)</a></li>
         <li><a href="#mcp-servers-sdks">🔌 MCP Servers, SDKs & Directories (30)</a></li>
-        <li><a href="#agent-skills">🧩 Agent Skills, Plugins & Prompting (37)</a></li>
+        <li><a href="#agent-skills">🧩 Agent Skills, Plugins & Prompting (41)</a></li>
         <li><a href="#memory-context-tokens">🧠 Memory, Context & Token Optimization (41)</a></li>
         <li><a href="#code-intelligence">🕸️ Code Intelligence & Code Graphs (15)</a></li>
         <li><a href="#browsers-scraping">🌐 Agent Browsers, Crawlers & Scraping (25)</a></li>
@@ -262,11 +262,13 @@ _SKILL.md registries, curated skill collections, plugin packs, and skill securit
 - [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) 🧩 📦 — Production-grade engineering skills for AI coding agents.
 - [**Agent Command Kit**](https://mission-control-prompts.vercel.app/) 🧩 — Curated prompt and command kit for organizing coding agent workflows.
 - [**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) 🧩 📦 — Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork.
+- [**anthropics/skills**](https://github.com/anthropics/skills) 🧩 📦 — Official Anthropic repository of reusable Agent Skills for Claude and coding agents.
 - [**asgeirtj/system_prompts_leaks**](https://github.com/asgeirtj/system_prompts_leaks) 🧩 📦 — Extracted system prompts from Anthropic - Claude Fable 5, Opus 4.8, Claude Code, Claude Design. OpenAI - ChatGPT GPT-5.6, Codex GPT-5.6, GPT-5.5. Google - Gemini 3.5 Flash, 3.1 Pro, Antigravity. xAI - Grok, Cursor, Copilot, VS Code, Perplexity, and more. Updated regularly.
 - [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) 🧩 📦 — A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [**blader/humanizer**](https://github.com/blader/humanizer) 🧩 📦 — Agent skill that removes signs of AI-generated writing from text.
 - [**browser-act/skills**](https://github.com/browser-act/skills) 🧩 🌐 📦 — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.
 - [**BuilderIO/skills**](https://github.com/BuilderIO/skills) 🧩 📦 — Skills for coding agents.
+- [**Bun Runtime (ECC)**](https://lobehub.com/skills/affaan-m-ecc-bun-runtime) 📇 🧩 — Agent skill for fast JavaScript/TypeScript tooling, bundling, and testing with Bun.
 - [**ComposioHQ/awesome-claude-skills**](https://github.com/ComposioHQ/awesome-claude-skills) 🧩 📦 — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows.
 - [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) 🧩 📦 — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [**dair-ai/Prompt-Engineering-Guide**](https://github.com/dair-ai/Prompt-Engineering-Guide) 🧩 🧠 📦 — Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
@@ -286,6 +288,8 @@ _SKILL.md registries, curated skill collections, plugin packs, and skill securit
 - [**obra/superpowers**](https://github.com/obra/superpowers) 🧩 📦 — An agentic skills framework & software development methodology that works.
 - [**openai/plugins**](https://github.com/openai/plugins) 🧩 📦 — OpenAI Plugins.
 - [**OthmanAdi/planning-with-files**](https://github.com/OthmanAdi/planning-with-files) 🧩 🧠 📦 — Persistent file-based planning for AI coding agents and long-running agentic tasks. Crash-proof markdown plans that survive context loss and /clear, plus a deterministic completion gate and multi-agent shared state on disk. Manus-style. Works with Claude Code, Codex CLI, Cursor, Kiro, OpenCode and 60+ agents via the SKILL.md standard.
+- [**PRD Skill (awesome-copilot)**](https://lobehub.com/skills/github-awesome-copilot-prd) 🧩 — Agent skill for drafting structured Product Requirements Documents before coding.
+- [**Project Planner (awesome-llm-apps)**](https://lobehub.com/skills/shubhamsaboo-awesome-llm-apps-project-planner) 🧩 — Agent skill for decomposing software specs into phased implementation plans.
 - [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) 🧩 📦 — from vibe coding to agentic engineering - practice makes claude perfect.
 - [**sickn33/agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) 🧩 📦 — Installable GitHub library of 1,900+ agentic skills for Claude Code, Cursor, Codex CLI, Autohand Code, Gemini CLI, Antigravity, and more. Includes specialized plugins, installer CLI, bundles, workflows, and official/community skill collections.
 - [**skill-creator (anthropics/skills)**](https://www.skills.sh/anthropics/skills/skill-creator) 🧩 — Installable agent skill `skill-creator` from `anthropics/skills` on skills.sh.

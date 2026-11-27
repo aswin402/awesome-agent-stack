@@ -46,7 +46,7 @@ This document specifies the structure and validation rules enforced on [`data/re
 | :--- | :---: | :--- | ---: |
 | `coding-agents-harnesses` | 🤖 | Coding Agents & Harnesses | 77 |
 | `mcp-servers-sdks` | 🔌 | MCP Servers, SDKs & Directories | 30 |
-| `agent-skills` | 🧩 | Agent Skills, Plugins & Prompting | 37 |
+| `agent-skills` | 🧩 | Agent Skills, Plugins & Prompting | 41 |
 | `memory-context-tokens` | 🧠 | Memory, Context & Token Optimization | 41 |
 | `code-intelligence` | 🕸️ | Code Intelligence & Code Graphs | 15 |
 | `browsers-scraping` | 🌐 | Agent Browsers, Crawlers & Scraping | 25 |

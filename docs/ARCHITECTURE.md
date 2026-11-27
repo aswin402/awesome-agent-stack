@@ -1,6 +1,6 @@
 # Awesome Agent Stack — Architecture & Operations
 
-This guide explains how **Awesome Agent Stack** (`340` curated resources across `12` categories) is structured, generated, validated in CI, and consumed programmatically.
+This guide explains how **Awesome Agent Stack** (`344` curated resources across `12` categories) is structured, generated, validated in CI, and consumed programmatically.
 
 ## Design Principles
 
