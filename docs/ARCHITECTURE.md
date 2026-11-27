@@ -1,6 +1,6 @@
 # Awesome Agent Stack — Architecture & Operations
 
-This guide explains how **Awesome Agent Stack** (`344` curated resources across `12` categories) is structured, generated, validated in CI, and consumed programmatically.
+This guide explains how **Awesome Agent Stack** (`344` curated resources across `27` categories) is structured, generated, validated in CI, and consumed programmatically.
 
 ## Design Principles
 
@@ -73,7 +73,7 @@ import json, urllib.request
 
 URL = "https://raw.githubusercontent.com/aswin402/awesome-agent-stack/main/data/resources.json"
 data = json.loads(urllib.request.urlopen(URL).read())
-matches = [item for item in data["items"] if item["category"] == "coding-agents-harnesses"]
+matches = [item for item in data["items"] if item["category"] == "terminal-coding-agents"]
 for item in matches[:5]:
     print(item["name"], "->", item["url"])
 ```

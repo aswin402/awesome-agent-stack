@@ -33,7 +33,7 @@ This document specifies the structure and validation rules enforced on [`data/re
   "name": "adolfousier/opencrabs",
   "url": "https://github.com/adolfousier/opencrabs",
   "description": "The all-in-one AI agent living in your terminal. Build landing, mobile apps, backends, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to your favorite channels.",
-  "category": "coding-agents-harnesses",
+  "category": "terminal-coding-agents",
   "tags": [
     "oss"
   ]
@@ -44,18 +44,33 @@ This document specifies the structure and validation rules enforced on [`data/re
 
 | Category ID | Emoji | Title | Current Count |
 | :--- | :---: | :--- | ---: |
-| `coding-agents-harnesses` | 🤖 | Coding Agents & Harnesses | 77 |
-| `mcp-servers-sdks` | 🔌 | MCP Servers, SDKs & Directories | 30 |
-| `agent-skills` | 🧩 | Agent Skills, Plugins & Prompting | 41 |
-| `memory-context-tokens` | 🧠 | Memory, Context & Token Optimization | 41 |
-| `code-intelligence` | 🕸️ | Code Intelligence & Code Graphs | 15 |
-| `browsers-scraping` | 🌐 | Agent Browsers, Crawlers & Scraping | 25 |
-| `sandboxes-eval-infra` | 🛡️ | Sandboxes, Routing & Eval Infra | 14 |
+| `terminal-coding-agents` | 💻 | Terminal Coding Agents & IDEs | 21 |
+| `multi-agent-orchestration` | 🕸️ | Multi-Agent Orchestrators & Fleets | 18 |
+| `opencode-ecosystem` | 🧩 | OpenCode Plugins & Extensions | 9 |
+| `spec-driven-workflows` | 📋 | Spec-Driven Dev & Task Planning | 7 |
+| `agent-frameworks-os` | 🏗️ | Agent Frameworks, OS & Assistants | 22 |
+| `mcp-directories-sdks` | 🧭 | MCP: Directories, SDKs & Gateways | 7 |
+| `mcp-code-memory` | 🔌 | MCP: Code Intelligence, Files & Memory | 11 |
+| `mcp-web-browser-search` | 🌐 | MCP: Web, Browser & Search | 7 |
+| `mcp-productivity-design` | 🧰 | MCP: Docs, Slack & Design | 5 |
+| `skills-registries` | 🗂️ | Skills: Directories & Registries | 6 |
+| `skills-coding-engineering` | 🛠️ | Skills: Coding, Planning & Workflows | 19 |
+| `skills-writing-research-plugins` | ✍️ | Skills: Research, Writing & Plugins | 10 |
+| `skills-prompts-security` | 🔐 | Skills: Optimization, Prompts & Security | 6 |
+| `agent-memory-stores` | 🧠 | Memory: Agent Memory Stores & Brains | 19 |
+| `knowledge-graphs-rag` | 🔗 | Memory: Knowledge Graphs & RAG | 13 |
+| `token-compression-analytics` | 📉 | Context Compression & Token Analytics | 9 |
+| `code-intelligence` | 🔎 | Code Intelligence, Semantic Grep & Review | 15 |
+| `agent-browsers` | 🌍 | Agent-Native & Headless Browsers | 13 |
+| `crawlers-scraping-search` | 🕷️ | Web Crawlers, Scrapers & Transcripts | 12 |
+| `sandboxes-eval-infra` | 🛡️ | Sandboxes, Routing, Evals & Guardrails | 14 |
 | `local-inference-research` | ⚡ | Local Inference, Kernels & Research | 24 |
-| `models-playgrounds` | 🤗 | Open Models & Playgrounds | 34 |
-| `vector-graph-search` | 🔍 | Vector, Graph & Search Infrastructure | 13 |
-| `agent-dev-doc-tools` | 📄 | Document & Dev Tooling for Agents | 8 |
-| `trading-quant-agents` | 📈 | Trading, Finance & On-Chain Agents | 22 |
+| `open-models-ollama` | 🤗 | Open-Weight Models (Hugging Face & Ollama) | 23 |
+| `ai-playgrounds-chat` | 💬 | AI Chat & Model Playgrounds | 11 |
+| `vector-graph-search` | 🗄️ | Vector, Graph & Embedded Databases | 13 |
+| `agent-dev-doc-tools` | 📄 | Document, AST & Security Tooling | 8 |
+| `trading-quant-agents` | 📈 | Trading Agents, Quant & Finance MCPs | 6 |
+| `trading-crypto-skills` | 🪙 | Skills: Trading & On-Chain Wallets | 16 |
 
 ## Allowed Tags (`legend`)
 
