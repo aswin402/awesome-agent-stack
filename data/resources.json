@@ -1,0 +1,3423 @@
+{
+  "title": "Awesome Agent Stack",
+  "repo_name": "awesome-agent-stack",
+  "github_user": "aswin402",
+  "tagline": "A curated directory of AI coding agent harnesses, MCP servers, SKILL.md ecosystems, memory layers, code graphs, agent browsers, sandboxes, and local inference engines.",
+  "about": "**Awesome Agent Stack** maps the end-to-end engineering stack for building and running autonomous AI coding and research agents: harnesses, Model Context Protocol (MCP) servers, reusable `SKILL.md` skills, persistent memory and token compression tools, codebase knowledge graphs, agent-native headless browsers, microVM sandboxes, and local LLM inference.\n\nAll entries live in [`data/resources.json`](data/resources.json) as structured data and compile cleanly into this `README.md` via `scripts/generate_readme.py`.",
+  "legend": [
+    {
+      "key": "rust",
+      "emoji": "🦀",
+      "label": "Rust"
+    },
+    {
+      "key": "python",
+      "emoji": "🐍",
+      "label": "Python"
+    },
+    {
+      "key": "ts",
+      "emoji": "📇",
+      "label": "TypeScript / JavaScript"
+    },
+    {
+      "key": "c",
+      "emoji": "⚡",
+      "label": "C / C++"
+    },
+    {
+      "key": "mcp",
+      "emoji": "🔌",
+      "label": "MCP server / SDK"
+    },
+    {
+      "key": "skill",
+      "emoji": "🧩",
+      "label": "Agent skill / plugin"
+    },
+    {
+      "key": "local",
+      "emoji": "🏠",
+      "label": "Local-first / self-hosted"
+    },
+    {
+      "key": "memory",
+      "emoji": "🧠",
+      "label": "Memory / context / graph"
+    },
+    {
+      "key": "browser",
+      "emoji": "🌐",
+      "label": "Browser / web crawling"
+    },
+    {
+      "key": "oss",
+      "emoji": "📦",
+      "label": "Open source repository"
+    }
+  ],
+  "categories": [
+    {
+      "id": "coding-agents-harnesses",
+      "title": "Coding Agents & Harnesses",
+      "emoji": "🤖",
+      "description": "Terminal agents, multi-agent orchestrators, spec-driven workflows, and IDE harnesses."
+    },
+    {
+      "id": "mcp-servers-sdks",
+      "title": "MCP Servers, SDKs & Directories",
+      "emoji": "🔌",
+      "description": "Model Context Protocol servers, gateways, SDKs, and discovery directories."
+    },
+    {
+      "id": "agent-skills",
+      "title": "Agent Skills, Plugins & Prompting",
+      "emoji": "🧩",
+      "description": "SKILL.md registries, curated skill collections, plugin packs, and skill security tools."
+    },
+    {
+      "id": "memory-context-tokens",
+      "title": "Memory, Context & Token Optimization",
+      "emoji": "🧠",
+      "description": "Persistent agent memory stores, knowledge graphs, RAG layers, and token compressors."
+    },
+    {
+      "id": "code-intelligence",
+      "title": "Code Intelligence & Code Graphs",
+      "emoji": "🕸️",
+      "description": "Semantic code search, AST/LSP indexing, automated wikis, and AI code review engines."
+    },
+    {
+      "id": "browsers-scraping",
+      "title": "Agent Browsers, Crawlers & Scraping",
+      "emoji": "🌐",
+      "description": "Headless browsers, LLM-friendly web crawlers, transcript extractors, and search engines."
+    },
+    {
+      "id": "sandboxes-eval-infra",
+      "title": "Sandboxes, Routing & Eval Infra",
+      "emoji": "🛡️",
+      "description": "MicroVM sandboxes, LLM gateways, structured outputs, observability, and guardrails."
+    },
+    {
+      "id": "local-inference-research",
+      "title": "Local Inference, Kernels & Research",
+      "emoji": "⚡",
+      "description": "Local model runtimes, KV-cache/quantization engines, OCR, and training/attention repos."
+    },
+    {
+      "id": "models-playgrounds",
+      "title": "Open Models & Playgrounds",
+      "emoji": "🤗",
+      "description": "Notable Hugging Face / Ollama open-weight models and web LLM playgrounds."
+    },
+    {
+      "id": "vector-graph-search",
+      "title": "Vector, Graph & Search Infrastructure",
+      "emoji": "🔍",
+      "description": "High-performance embedded vector DBs, graph databases, and full-text search engines."
+    },
+    {
+      "id": "agent-dev-doc-tools",
+      "title": "Document & Dev Tooling for Agents",
+      "emoji": "📄",
+      "description": "PDF/Office-to-Markdown converters, AST tools, security testing, and analytics for agents."
+    },
+    {
+      "id": "trading-quant-agents",
+      "title": "Trading, Finance & On-Chain Agents",
+      "emoji": "📈",
+      "description": "Quantitative finance libraries, prediction-market/trading agents, and finance MCPs & skills."
+    }
+  ],
+  "built_with": [
+    [
+      "JSON",
+      "https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white",
+      "https://www.json.org/"
+    ],
+    [
+      "Python",
+      "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white",
+      "https://www.python.org/"
+    ],
+    [
+      "GitHub Actions",
+      "https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white",
+      "https://github.com/features/actions"
+    ]
+  ],
+  "sister_repos": [
+    [
+      "awesome-ui",
+      "Modern React, Tailwind, shadcn/ui, AI-native UI, animation, 3D, Flutter, and design resources."
+    ],
+    [
+      "awesome-code-video",
+      "Programmatic video engines, motion skills, AI video/image generation, voice, and avatars."
+    ]
+  ],
+  "items": [
+    {
+      "name": "adolfousier/opencrabs",
+      "url": "https://github.com/adolfousier/opencrabs",
+      "description": "The all-in-one AI agent living in your terminal. Build landing, mobile apps, backends, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to your favorite channels.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "agent0ai/dox",
+      "url": "https://github.com/agent0ai/dox",
+      "description": "Self-documenting AGENTS.md.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "AIsa",
+      "url": "https://aisa.one/",
+      "description": "Capability and payment infrastructure layer for the agentic economy.",
+      "category": "coding-agents-harnesses",
+      "tags": []
+    },
+    {
+      "name": "algorithmicsuperintelligence/openevolve",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+      "description": "Open-source implementation of AlphaEvolve.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "AtomicBot-ai/atomic-agent",
+      "url": "https://github.com/AtomicBot-ai/atomic-agent",
+      "description": "Local First Ai Agent. Optimized for Local Ai models. Long context window. Proper tools callings. Runs privately on your device.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "awesome-opencode/awesome-opencode",
+      "url": "https://github.com/awesome-opencode/awesome-opencode",
+      "description": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator/tree/main/apps/opencode-plugin",
+      "description": "plannotator/apps/opencode-plugin at main · backnotprop/plannotator.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "BloopAI/vibe-kanban",
+      "url": "https://github.com/BloopAI/vibe-kanban",
+      "description": "Get 10X more out of Claude Code, Codex or any coding agent.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "bmad-code-org/BMAD-METHOD",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "description": "Breakthrough Method for Agile Ai Driven Development.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Brainwires",
+      "url": "https://brainwires.dev/",
+      "description": "AI coding agent framework and orchestration toolkit.",
+      "category": "coding-agents-harnesses",
+      "tags": []
+    },
+    {
+      "name": "BuilderIO/agent-native",
+      "url": "https://github.com/BuilderIO/agent-native",
+      "description": "A framework for building agent-native applications.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "description": "AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "python",
+        "skill",
+        "browser"
+      ]
+    },
+    {
+      "name": "cocktailpeanut/hermes-mod",
+      "url": "https://github.com/cocktailpeanut/hermes-mod",
+      "description": "Open-source repository cocktailpeanut/hermes-mod.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "code-yeongyu/oh-my-openagent",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "description": "omo/lazycodex: The coding agent for tokenmaxxers;the one and only agent harness for complex codebases. For your Codex, for your OpenCode.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "cosmicstack-labs/mercury-agent",
+      "url": "https://github.com/cosmicstack-labs/mercury-agent",
+      "description": "Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI or Telegram.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "DeepExperience/Harness-R1",
+      "url": "https://github.com/DeepExperience/Harness-R1",
+      "description": "Official Repository of Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "derekbar90/opencode-conductor",
+      "url": "https://github.com/derekbar90/opencode-conductor",
+      "description": "Open-source repository derekbar90/opencode-conductor.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Dicklesworthstone/pi_agent_rust",
+      "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "description": "High-performance AI coding agent CLI written in Rust with zero unsafe code.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "EverMind-AI/Raven",
+      "url": "https://github.com/EverMind-AI/Raven",
+      "description": "The memory-first self-improving agent harness built on EverOS.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "eyaltoledano/claude-task-master",
+      "url": "https://github.com/eyaltoledano/claude-task-master",
+      "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Fission-AI/OpenSpec",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "description": "Spec-driven development (SDD) for AI coding assistants.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "flow-engineer/flow",
+      "url": "https://github.com/flow-engineer/flow",
+      "description": "One framework to bring your product to Claude, ChatGPT, the terminal, WhatsApp, iMessage, Telegram and your own app.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Forsy-AI/agent-apprenticeship",
+      "url": "https://github.com/Forsy-AI/agent-apprenticeship",
+      "description": "The living ecosystem where AI agents run automated workflow loops on any task, improve through execution, and turn each run into reusable work experience + data to improve future agents.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "github/copilot-sdk",
+      "url": "https://github.com/github/copilot-sdk",
+      "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "description": "Toolkit to help you get started with Spec-Driven Development.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Google's open agentic orchestration runtime.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "gsd-build/get-shit-done",
+      "url": "https://github.com/gsd-build/get-shit-done",
+      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "Hermes Atlas",
+      "url": "https://hermesatlas.com/",
+      "description": "Community map of 100+ tools and extensions for Hermes Agent.",
+      "category": "coding-agents-harnesses",
+      "tags": []
+    },
+    {
+      "name": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description": "Build resilient agents.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "librefang/librefang",
+      "url": "https://github.com/librefang/librefang",
+      "description": "LibreFang is an open-source agent operating system written in Rust.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "loops!",
+      "url": "https://loops.elorm.xyz/",
+      "description": "Collection of pre-built autonomous coding agent loops and workflows.",
+      "category": "coding-agents-harnesses",
+      "tags": []
+    },
+    {
+      "name": "mastra-ai/mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "ts"
+      ]
+    },
+    {
+      "name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "ML AI Code",
+      "url": "https://code.ml.ai/",
+      "description": "AI software engineering environment with verifiable execution.",
+      "category": "coding-agents-harnesses",
+      "tags": []
+    },
+    {
+      "name": "mohak34/opencode-notifier",
+      "url": "https://github.com/mohak34/opencode-notifier",
+      "description": "OpenCode plugin for desktop notifications and sounds on permission, completion, and error events.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "muellerberndt/mini-agi",
+      "url": "https://github.com/muellerberndt/mini-agi",
+      "description": "MiniAGI is a simple general-purpose AI agent based on the OpenAI API.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "Nano-Collective/nanocoder",
+      "url": "https://github.com/Nano-Collective/nanocoder",
+      "description": "An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "nousresearch/hermes-agent",
+      "url": "https://github.com/nousresearch/hermes-agent",
+      "description": "The agent that grows with you.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "ogulcancelik/herdr",
+      "url": "https://github.com/ogulcancelik/herdr",
+      "description": "agent multiplexer that lives in your terminal.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "description": "OpenHands: AI-Driven Development.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "opensoft/oh-my-opencode",
+      "url": "https://github.com/opensoft/oh-my-opencode",
+      "description": "#1 OpenCode Plugin- Battery included. ASYNC SUBAGENTS (YES LIKE CLAUDE CODE) · Curated agents with proper models · Crafted tools like LSP/AST included · Curated MCPs · Claude Code Compatible Layer — Steroids for your OpenCode. The Best LLM Agent Experience is Here.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "mcp",
+        "skill"
+      ]
+    },
+    {
+      "name": "opensquilla/opensquilla",
+      "url": "https://github.com/opensquilla/opensquilla",
+      "description": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "OrchestratorInc/agent-orchestrator",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "description": "Open-source (Apache-2.0) orchestrator for Claude Code, Codex & 30+ coding agents. Plan, run and supervise agent teams from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "PrimeIntellect-ai/prime-agent",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+      "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "proxysoul/Empryo",
+      "url": "https://github.com/proxysoul/Empryo",
+      "description": "Empryo issue tracker + SoulForge (v2). Empryo is the graph-powered AI coding agent that edits symbols, not strings: AST surgery, full LSP, a live code genome. Get it at https://empryo.com.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "rerun-build/rerun",
+      "url": "https://github.com/rerun-build/rerun",
+      "description": "AI coworkers that run your work. Self-hostable, AGPL-3.0.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "rlaope/oh-my-hermes",
+      "url": "https://github.com/rlaope/oh-my-hermes",
+      "description": "The coding harness with Hermes Agent wired into IDE.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Rose22/openlumara",
+      "url": "https://github.com/Rose22/openlumara",
+      "description": "AI agent framework, written from scratch (not based on openclaw), focused on stripping it down to the bare necessities, optimizing token count, reducing security risks. modular so you can enable only exactly what you need.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "shadcn/improve",
+      "url": "https://github.com/shadcn/improve",
+      "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agent & RAG apps you can actually run — clone, customize, ship.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "sopaco/cowork-forge",
+      "url": "https://github.com/sopaco/cowork-forge",
+      "description": "AI-powered software development system that automates the entire lifecycle from requirements analysis to code delivery through specialized agent collaboration.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "spoons-and-mirrors/subtask2",
+      "url": "https://github.com/spoons-and-mirrors/subtask2",
+      "description": "A stronger opencode /command handler.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop and mobile.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "taracodlabs/aiden",
+      "url": "https://github.com/taracodlabs/aiden",
+      "description": "Aiden — Autonomous AI agent that operates your computer with prompts: browser control, terminal execution, workflows, tools, recovery systems, and persistent memory. Built solo. AGPL-3.0.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory",
+        "browser"
+      ]
+    },
+    {
+      "name": "Tarquinen/opencode-dynamic-context-pruning",
+      "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+      "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "teambition/CoPaw",
+      "url": "https://github.com/teambition/CoPaw",
+      "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "tim-osterhus/millrace",
+      "url": "https://github.com/tim-osterhus/millrace",
+      "description": "Turns repeatable, domain-agnostic workflows into graph-driven loops.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "tinyhumansai/openhuman",
+      "url": "https://github.com/tinyhumansai/openhuman",
+      "description": "Your Personal AI super intelligence. Private, Simple and extremely powerful.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "truefoundry/trueforge",
+      "url": "https://github.com/truefoundry/trueforge",
+      "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Two-Weeks-Team/vibeCat",
+      "url": "https://github.com/Two-Weeks-Team/vibeCat",
+      "description": "macOS desktop companion for solo developers — an AI coding partner that watches your screen, hears your voice, remembers context, and proactively helps. Built for Gemini Live Agent Challenge 2026.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "vercel-labs/eve-software-factory-template",
+      "url": "https://github.com/vercel-labs/eve-software-factory-template",
+      "description": "Meet Foreman, an eve Software Factory.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "vtemian/micode",
+      "url": "https://github.com/vtemian/micode",
+      "description": "RPI OpenCode Plugin.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "vtemian/octto",
+      "url": "https://github.com/vtemian/octto",
+      "description": "Interactive brainstorming UI for OpenCode agents - multi-question forms, decisions, and real-time feedback.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Waishnav/devspace",
+      "url": "https://github.com/Waishnav/devspace",
+      "description": "Turn ChatGPT into Codex and enjoy ChatGPT usage separately :).",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "webfuse-com/awesome-autoresearch",
+      "url": "https://github.com/webfuse-com/awesome-autoresearch",
+      "description": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "xai-org/grok-build",
+      "url": "https://github.com/xai-org/grok-build",
+      "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "yeachan-heo/oh-my-claudecode",
+      "url": "https://github.com/yeachan-heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "yorgai/ORG2",
+      "url": "https://github.com/yorgai/ORG2",
+      "description": "Open-source Cursor-style agent IDE — but built for reviewability and control. Built-in rust harness; supports 10+ CLIs.",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "description": "Open-source super AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-model, multi-channel. Lightweight, extensible, one-line install. (formerly chatgpt-on-wechat).",
+      "category": "coding-agents-harnesses",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "0xK3vin/MegaMemory",
+      "url": "https://github.com/0xK3vin/MegaMemory",
+      "description": "Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "agentgateway/agentgateway",
+      "url": "https://github.com/agentgateway/agentgateway",
+      "description": "Next Generation Agentic Proxy for AI Agents and MCP servers.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "aimino-tech/opendocswork-mcp",
+      "url": "https://github.com/aimino-tech/opendocswork-mcp",
+      "description": "Rust-native MCP server for Office document processing (Excel, Word, PowerPoint). Sub-millisecond, local-first, open source.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust",
+        "local"
+      ]
+    },
+    {
+      "name": "aswin402/headroom-mcp",
+      "url": "https://github.com/aswin402/headroom-mcp",
+      "description": "MCP server wrapper for Headroom LLM context and tool-output compression.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "Chipp MCP Server",
+      "url": "https://mcpservers.org/servers/chipp-mcp",
+      "description": "MCP server integration listed in Awesome MCP Servers.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "Chromewright MCP",
+      "url": "https://mcpservers.org/servers/bnomei/chromewright",
+      "description": "MCP server for Chromium/Playwright browser automation.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "mcp",
+        "browser"
+      ]
+    },
+    {
+      "name": "ckanthony/Chisel",
+      "url": "https://github.com/ckanthony/Chisel",
+      "description": "Rust powered precision file tools for AI agents thats minimize context use: patch-based edits, kernel-enforced path confinement. Dramatically fewer tokens than naive read/write. MCP Server or embeddable, bring your own MCP (Rust, Python, Nodejs). Come with Skills.md (npx skills add ckanthony/Chisel).",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust",
+        "python",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "description": "High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "Forge MCP",
+      "url": "https://forgemcp.dev/",
+      "description": "Terminal-focused MCP server built for AI coding agents.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "icons8/icons8-mcp",
+      "url": "https://github.com/icons8/icons8-mcp",
+      "description": "Massive icon packs for vibe-coding.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ihor-sokoliuk/mcp-searxng",
+      "url": "https://github.com/ihor-sokoliuk/mcp-searxng",
+      "description": "MCP Server for SearXNG.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "Jakedismo/codegraph-rust",
+      "url": "https://github.com/Jakedismo/codegraph-rust",
+      "description": "100% Rust implementation of code graphRAG with blazing fast AST+FastML parsing, surrealDB backend and advanced agentic code analysis tools through MCP for efficient code agent context management.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "KnockOutEZ/wigolo",
+      "url": "https://github.com/KnockOutEZ/wigolo",
+      "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "local",
+        "browser"
+      ]
+    },
+    {
+      "name": "modelcontextprotocol/rust-sdk",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk",
+      "description": "The official Rust SDK for the Model Context Protocol.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "native-devtools-mcp",
+      "url": "https://protodex.io/servers/sh3ll3x3c-native-devtools-mcp.html",
+      "description": "MCP server exposing native browser/code developer tools to AI agents.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "mcp",
+        "browser"
+      ]
+    },
+    {
+      "name": "nhrbuilds/flashbrowse",
+      "url": "https://github.com/nhrbuilds/flashbrowse",
+      "description": "Token-compressed, AXTree-native headless browser and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust",
+        "python",
+        "memory",
+        "browser"
+      ]
+    },
+    {
+      "name": "NovadaLabs/novada-mcp",
+      "url": "https://github.com/NovadaLabs/novada-mcp",
+      "description": "Open-source repository NovadaLabs/novada-mcp.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "Nutlope/inspo",
+      "url": "https://github.com/Nutlope/inspo",
+      "description": "Real websites for your coding agent to learn design from, searchable over MCP.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "pipeabellos/thetoolforthat",
+      "url": "https://github.com/pipeabellos/thetoolforthat",
+      "description": "500+ curated tools, resources, and agencies for builders and creators. With MCP server for AI coding agents.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "PrefectHQ/fastmcp",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "description": "The fast, Pythonic way to build MCP servers and clients.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "python"
+      ]
+    },
+    {
+      "name": "PulseMCP",
+      "url": "https://www.pulsemcp.com/servers",
+      "description": "Daily-updated directory tracking 14,000+ Model Context Protocol servers.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "repowise-dev/repowise",
+      "url": "https://github.com/repowise-dev/repowise",
+      "description": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "rust-mcp-stack/mcp-discovery",
+      "url": "https://github.com/rust-mcp-stack/mcp-discovery",
+      "description": "A command-line tool written in Rust for discovering and documenting MCP Server capabilities.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust"
+      ]
+    },
+    {
+      "name": "rust-mcp-stack/rust-mcp-filesystem",
+      "url": "https://github.com/rust-mcp-stack/rust-mcp-filesystem",
+      "description": "Blazing-fast, asynchronous MCP server for seamless filesystem operations.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust"
+      ]
+    },
+    {
+      "name": "slack-samples/bolt-js-slack-mcp-server",
+      "url": "https://github.com/slack-samples/bolt-js-slack-mcp-server",
+      "description": "A sample app that features an agent that leverages Slack's MCP.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "ts",
+        "memory"
+      ]
+    },
+    {
+      "name": "suatkocar/codegraph",
+      "url": "https://github.com/suatkocar/codegraph",
+      "description": "Codebase intelligence MCP server — semantic code graph with vector search. Native Rust, 32 languages, 44 tools, sub-second indexing.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "tirth8205/code-review-graph",
+      "url": "https://github.com/tirth8205/code-review-graph",
+      "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "u14app/deep-research",
+      "url": "https://github.com/u14app/deep-research",
+      "description": "Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP server.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "varlabz/searxng-mcp",
+      "url": "https://github.com/varlabz/searxng-mcp",
+      "description": "SearxNG Search with MCP / CLI.",
+      "category": "mcp-servers-sdks",
+      "tags": [
+        "oss",
+        "mcp"
+      ]
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "Agent Command Kit",
+      "url": "https://mission-control-prompts.vercel.app/",
+      "description": "Curated prompt and command kit for organizing coding agent workflows.",
+      "category": "agent-skills",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "description": "Extracted system prompts from Anthropic - Claude Fable 5, Opus 4.8, Claude Code, Claude Design. OpenAI - ChatGPT GPT-5.6, Codex GPT-5.6, GPT-5.5. Google - Gemini 3.5 Flash, 3.1 Pro, Antigravity. xAI - Grok, Cursor, Copilot, VS Code, Perplexity, and more. Updated regularly.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "browser-act/skills",
+      "url": "https://github.com/browser-act/skills",
+      "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "browser"
+      ]
+    },
+    {
+      "name": "BuilderIO/skills",
+      "url": "https://github.com/BuilderIO/skills",
+      "description": "Skills for coding agents.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "dair-ai/Prompt-Engineering-Guide",
+      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "description": "Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "davepoon/buildwithclaude",
+      "url": "https://github.com/davepoon/buildwithclaude",
+      "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "mcp"
+      ]
+    },
+    {
+      "name": "Imbad0202/academic-research-skills",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "Jeffallan/claude-skills",
+      "url": "https://github.com/Jeffallan/claude-skills",
+      "description": "66 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "juliusbrussee/caveman",
+      "url": "https://github.com/juliusbrussee/caveman",
+      "description": "why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "LobeHub Skills",
+      "url": "https://lobehub.com/skills",
+      "description": "Agent skills marketplace compatible with Claude Code, Codex, and Cursor.",
+      "category": "agent-skills",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "majiayu000/claude-skill-registry",
+      "url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/render-output",
+      "description": "claude-skill-registry/skills/development/render-output at main · majiayu000/claude-skill-registry.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "microsoft/SkillOpt",
+      "url": "https://github.com/microsoft/SkillOpt",
+      "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "mukul975/Anthropic-Cybersecurity-Skills",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "OthmanAdi/planning-with-files",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "description": "Persistent file-based planning for AI coding agents and long-running agentic tasks. Crash-proof markdown plans that survive context loss and /clear, plus a deterministic completion gate and multi-agent shared state on disk. Manus-style. Works with Claude Code, Codex CLI, Cursor, Kiro, OpenCode and 60+ agents via the SKILL.md standard.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "Installable GitHub library of 1,900+ agentic skills for Claude Code, Cursor, Codex CLI, Autohand Code, Gemini CLI, Antigravity, and more. Includes specialized plugins, installer CLI, bundles, workflows, and official/community skill collections.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "skill-creator (anthropics/skills)",
+      "url": "https://www.skills.sh/anthropics/skills/skill-creator",
+      "description": "Installable agent skill `skill-creator` from `anthropics/skills` on skills.sh.",
+      "category": "agent-skills",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "skills-hub.ai",
+      "url": "https://skills-hub.ai/",
+      "description": "Free AI skills directory with one-command setup for Claude Code & Cursor.",
+      "category": "agent-skills",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "skills.sh",
+      "url": "https://skills.sh/",
+      "description": "Open directory and CLI registry for AI coding agent skills.",
+      "category": "agent-skills",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "SkillsMD",
+      "url": "https://skillsmd.dev/",
+      "description": "Open registry for discovering and installing SKILL.md agent skills.",
+      "category": "agent-skills",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "spotify/portal-ai-plugins",
+      "url": "https://github.com/spotify/portal-ai-plugins/tree/main/plugins/shunt",
+      "description": "portal-ai-plugins/plugins/shunt at main · spotify/portal-ai-plugins.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "TheoRata/Report-Skill",
+      "url": "https://github.com/TheoRata/Report-Skill",
+      "description": "A Claude Code skill that turns long-form agent output into a designed HTML report — TOC, callouts, framed figures, footnotes, light/dark themes, and one-click export back to Markdown.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "VoltAgent/awesome-claude-code-subagents",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "yusufkaraaslan/Skill_Seekers",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection.",
+      "category": "agent-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "0xranx/OpenContext",
+      "url": "https://github.com/0xranx/OpenContext",
+      "description": "A personal context store for AI agents and assistants—reuse your existing coding agent CLI (Codex/Claude/OpenCode) with built‑in Skills/tools and a desktop GUI to capture, search, and reuse project knowledge across agents and repos.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "automataIA/graphrag-rs",
+      "url": "https://github.com/automataIA/graphrag-rs",
+      "description": "GraphRAG-rs is a high-performance, state-of-the-art Rust implementation of GraphRAG (Graph-based Retrieval Augmented Generation) that builds knowledge graphs from documents and enables natural language querying with configurable entity extraction and local LLM integration.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "rust",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "bholmesdev/hubble.md",
+      "url": "https://github.com/bholmesdev/hubble.md",
+      "description": "The best notepad for you and your agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "CaviraOSS/OpenMemory",
+      "url": "https://github.com/CaviraOSS/OpenMemory",
+      "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "chopratejas/headroom",
+      "url": "https://github.com/chopratejas/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answers. Library, proxy, MCP server.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "ClawDB",
+      "url": "https://clawdb.dev/",
+      "description": "Dedicated memory database layer for autonomous AI agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "name": "cocoindex-io/cocoindex",
+      "url": "https://github.com/cocoindex-io/cocoindex",
+      "description": "Incremental engine for long horizon agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "CyrusNuevoDia/capn-hook",
+      "url": "https://github.com/CyrusNuevoDia/capn-hook",
+      "description": "Dynamic memory for coding agents: chart discoveries as you explore, cache-bust when files change.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "evokoa/pgcontext",
+      "url": "https://github.com/evokoa/pgcontext",
+      "description": "A full AI search engine, built into Postgres.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "Felo-Inc/memclaw",
+      "url": "https://github.com/Felo-Inc/memclaw",
+      "description": "Persistent project memory for AI coding agents — isolated workspaces per project, web dashboard to review what your agent remembers, team collaboration. Free to use.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "description": "Build Real-Time Knowledge Graphs for AI Agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "GoogleCloudPlatform/knowledge-catalog",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf",
+      "description": "knowledge-catalog/okf at main · GoogleCloudPlatform/knowledge-catalog.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "iwe-org/iwe",
+      "url": "https://github.com/iwe-org/iwe",
+      "description": "Markdown memory system for you and your AI agent.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "JayPokale/Chisle",
+      "url": "https://github.com/JayPokale/Chisle",
+      "description": "Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 8 more. Zero deps, published benchmarks including the runs it loses.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "junhoyeo/tokscale",
+      "url": "https://github.com/junhoyeo/tokscale",
+      "description": "A CLI tool for tracking token usage from OpenCode, Claude Code, 🦞OpenClaw, Pi, Codex, Gemini, Cursor, AmpCode, Factory Droid, Kimi, and more! • 🏅Global Leaderboard + 2D/3D Contributions Graph.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "karpathy/llm-wiki",
+      "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "description": "Andrej Karpathy's pattern for maintaining a persistent LLM-curated personal wiki.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "kenn-io/agentsview",
+      "url": "https://github.com/kenn-io/agentsview",
+      "description": "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 20 other agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "letta-ai/letta",
+      "url": "https://github.com/letta-ai/letta",
+      "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "description": "Universal memory layer for AI Agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "MemTensor/MemOS",
+      "url": "https://github.com/MemTensor/MemOS",
+      "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "microsoft/TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "mindmuxai/brain.md",
+      "url": "https://github.com/mindmuxai/brain.md",
+      "description": "A persistent, file-based memory layer for coding agents — give Claude Code, Codex & others a project brain (durable decisions, requirements, constraints) via a zero-dependency CLI.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "python",
+        "memory"
+      ]
+    },
+    {
+      "name": "open-metadata/openmetadata",
+      "url": "https://github.com/open-metadata/openmetadata",
+      "description": "The Open Context Layer for Data and AI, OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "description": "LlamaIndex is the document processing platform for AI.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "Sediment",
+      "url": "https://sediment.sh/",
+      "description": "Persistent semantic memory layer designed for AI agents.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "name": "semantica-agi/semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "description": "Graph-Native Infrastructure for Context and Accountable AI Systems.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "StarTrail-org/LEANN",
+      "url": "https://github.com/StarTrail-org/LEANN",
+      "description": "MLsys2026]: RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "supercompress/supercompress",
+      "url": "https://github.com/supercompress/supercompress",
+      "description": "Query-aware context compression for LLMs and coding agents. Cut ~65% of input tokens.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "TencentCloud/TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "toon-format/toon",
+      "url": "https://github.com/toon-format/toon",
+      "description": "Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "ts",
+        "memory"
+      ]
+    },
+    {
+      "name": "topoteretes/cognee",
+      "url": "https://github.com/topoteretes/cognee",
+      "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory across sessions with a self-hosted knowledge graph engine.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "VectifyAI/OpenKB",
+      "url": "https://github.com/VectifyAI/OpenKB",
+      "description": "OpenKB: Open LLM Knowledge Base.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "description": "Hindsight: Agent Memory That Learns.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "volcengine/OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss",
+        "skill",
+        "memory"
+      ]
+    },
+    {
+      "name": "yifanfeng97/Hyper-Extract",
+      "url": "https://github.com/yifanfeng97/Hyper-Extract",
+      "description": "Hypergraph is more powerful. Transform unstructured text into structured knowledge with LLMs. Graphs, hypergraphs, and spatio-temporal extractions — with one command.",
+      "category": "memory-context-tokens",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "abhigyanpatwari/GitNexus",
+      "url": "https://github.com/abhigyanpatwari/GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "AsyncFuncAI/deepwiki-open",
+      "url": "https://github.com/AsyncFuncAI/deepwiki-open",
+      "description": "Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "can1357/jegrep",
+      "url": "https://github.com/can1357/jegrep",
+      "description": "Semantic grep: find code by describing what you're looking for, powered by Jev.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "colbymchenry/codegraph",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "description": "Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool calls, 100% local.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "Egonex-AI/Understand-Anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "harlan-zw/ripide",
+      "url": "https://github.com/harlan-zw/ripide",
+      "description": "IDE-like refactoring for agents - ~2x faster with ~50% less tokens. Works with TS, Vue, React & more.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "ix-infrastructure/Ix",
+      "url": "https://github.com/ix-infrastructure/Ix",
+      "description": "Understand any codebase instantly. System intelligence for codebases, built for humans and AI.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "JordanCoin/codemap",
+      "url": "https://github.com/JordanCoin/codemap",
+      "description": "a project brain for your AI. Give LLMs instant architectural context without burning tokens.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "millionco/react-doctor",
+      "url": "https://github.com/millionco/react-doctor",
+      "description": "Your agent writes bad React. This catches it.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "minishlab/semble",
+      "url": "https://github.com/minishlab/semble",
+      "description": "Fast and Accurate Code Search for Agents. Uses ~98% fewer tokens than grep+read.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "sentrux/sentrux",
+      "url": "https://github.com/sentrux/sentrux",
+      "description": "Real-time architectural sensor that helps AI agents close the feedback loop, enabling recursive self-improvement of code quality. Pure Rust.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "sopaco/deepwiki-rs",
+      "url": "https://github.com/sopaco/deepwiki-rs",
+      "description": "Turn code into clarity. Generate accurate technical docs and AI-ready context in minutes—perfectly structured for human teams and intelligent agents.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "trailhq/Graft",
+      "url": "https://github.com/trailhq/Graft",
+      "description": "Turbocharge Claude Code, Cursor, Codex, Gemini & every coding agent: faster, cheaper, with contextual understanding specific to your codebase.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "zvec-ai/zvec-grep",
+      "url": "https://github.com/zvec-ai/zvec-grep",
+      "description": "Local-first search across your workspace, built for humans and AI agents.",
+      "category": "code-intelligence",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "alibaba/page-agent",
+      "url": "https://github.com/alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "ts"
+      ]
+    },
+    {
+      "name": "Apify",
+      "url": "https://apify.com/",
+      "description": "Full-stack web scraping, crawling, and browser automation cloud platform.",
+      "category": "browsers-scraping",
+      "tags": [
+        "browser"
+      ]
+    },
+    {
+      "name": "apify/crawlee",
+      "url": "https://github.com/apify/crawlee",
+      "description": "Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "ts",
+        "memory",
+        "browser"
+      ]
+    },
+    {
+      "name": "browser-use/browser-harness",
+      "url": "https://github.com/browser-use/browser-harness",
+      "description": "Browser Harness | Self-healing harness that enables LLMs to complete any task.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description": "An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl!",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "python",
+        "browser"
+      ]
+    },
+    {
+      "name": "dajofrey/Netzhaut",
+      "url": "https://github.com/dajofrey/Netzhaut",
+      "description": "Web Browser Engine written in C.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "c",
+        "browser"
+      ]
+    },
+    {
+      "name": "GSD Browser",
+      "url": "https://opengsd.net/products/gsd-browser",
+      "description": "Lightweight agent-oriented browser automation tool from Open GSD.",
+      "category": "browsers-scraping",
+      "tags": [
+        "browser"
+      ]
+    },
+    {
+      "name": "h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "description": "The headless browser for AI agents and web scraping.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "ItzCrazyKns/Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "description": "Vane is an AI-powered answering engine.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "jdepoix/youtube-transcript-api",
+      "url": "https://github.com/jdepoix/youtube-transcript-api",
+      "description": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do!",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "python",
+        "browser"
+      ]
+    },
+    {
+      "name": "jethronap/rust-webscraper",
+      "url": "https://github.com/jethronap/rust-webscraper",
+      "description": "A rudimentary web scraper written in Rust.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "rust",
+        "browser"
+      ]
+    },
+    {
+      "name": "lexmount/moli",
+      "url": "https://github.com/lexmount/moli",
+      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "rust",
+        "browser"
+      ]
+    },
+    {
+      "name": "lightpanda-io/browser",
+      "url": "https://github.com/lightpanda-io/browser",
+      "description": "Lightpanda: the headless browser designed for AI and automation.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "mrslbt/rippr",
+      "url": "https://github.com/mrslbt/rippr",
+      "description": "YouTube transcript ripper for RAG, LLM workflows, and AI research. Chrome extension. Multiple output formats.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "neon-mmd/websurfx",
+      "url": "https://github.com/neon-mmd/websurfx",
+      "description": "An open source alternative to searx which provides a modern-looking, lightning-fast, privacy respecting, secure meta search engine.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "only_scraper",
+      "url": "https://docs.rs/only_scraper/latest/only_scraper/",
+      "description": "Rust crate `only_scraper` documentation on docs.rs.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "rust",
+        "browser"
+      ]
+    },
+    {
+      "name": "paul-nameless/agweb",
+      "url": "https://github.com/paul-nameless/agweb",
+      "description": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "projectdiscovery/katana",
+      "url": "https://github.com/projectdiscovery/katana",
+      "description": "A next-generation crawling and spidering framework.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "Strawberry Browser",
+      "url": "https://strawberrybrowser.com/",
+      "description": "AI-native agentic browser for automated research and web tasks.",
+      "category": "browsers-scraping",
+      "tags": [
+        "browser"
+      ]
+    },
+    {
+      "name": "supermemoryai/markdowner",
+      "url": "https://github.com/supermemoryai/markdowner",
+      "description": "A fast tool to convert any website into LLM-ready markdown data. Built by https://supermemory.ai.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "Swarm Rebuild",
+      "url": "https://chromewebstore.google.com/detail/swarm-rebuild/diaeaocnhdhbknkbfbnkjikfcgokainm",
+      "description": "Chrome extension for inspecting and rebuilding web interfaces with agents.",
+      "category": "browsers-scraping",
+      "tags": []
+    },
+    {
+      "name": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "description": "Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "python",
+        "browser"
+      ]
+    },
+    {
+      "name": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents.",
+      "category": "browsers-scraping",
+      "tags": [
+        "oss",
+        "browser"
+      ]
+    },
+    {
+      "name": "567-labs/instructor",
+      "url": "https://github.com/567-labs/instructor",
+      "description": "structured outputs for llms.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "9Router",
+      "url": "https://9router.com/",
+      "description": "Free multi-provider AI router with smart fallback for Claude, Codex, and more.",
+      "category": "sandboxes-eval-infra",
+      "tags": []
+    },
+    {
+      "name": "AGGIB/Stroq",
+      "url": "https://github.com/AGGIB/Stroq",
+      "description": "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "astrid-runtime/astrid",
+      "url": "https://github.com/astrid-runtime/astrid",
+      "description": "Astrid is a portable, capability-secure operating system for composable software.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "daytonaio/daytona",
+      "url": "https://github.com/daytonaio/daytona",
+      "description": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "dottxt-ai/outlines",
+      "url": "https://github.com/dottxt-ai/outlines",
+      "description": "Structured Outputs.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "description": "Open source AI engineering platform: LLM evals, observability, metrics, prompt management, playground, datasets. Integrates with OpenTelemetry, LangChain, OpenAI SDK, LiteLLM, and more. 🍊YC W23.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "description": "A small, fast container runtime for macOS, Windows and Linux.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "description": "DSPy: The framework for programming—not prompting—language models.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "superagent-ai/gateway",
+      "url": "https://github.com/superagent-ai/gateway",
+      "description": "A tiny Rust gateway for running coding agents across model providers safely.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "superradcompany/microsandbox",
+      "url": "https://github.com/superradcompany/microsandbox",
+      "description": "easy, fast and local-first microVM runtime.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "TencentCloud/CubeSandbox",
+      "url": "https://github.com/TencentCloud/CubeSandbox",
+      "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "vibrantlabsai/ragas",
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "description": "Supercharge Your LLM Application Evaluations 🚀.",
+      "category": "sandboxes-eval-infra",
+      "tags": [
+        "oss",
+        "python",
+        "memory"
+      ]
+    },
+    {
+      "name": "AarambhDevHub/aarambh-studio",
+      "url": "https://github.com/AarambhDevHub/aarambh-studio",
+      "description": "Decoder-only LLM built from scratch in pure Rust using Candle — no Python, no PyTorch. Gated DeltaNet + sparse attention, fine-grained MoE, native video/document understanding, long-horizon tool agents, quantization-aware training. Scales: Tiny (25M) to Large (1.3B).",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "rust",
+        "python"
+      ]
+    },
+    {
+      "name": "alexzhang13/rlm",
+      "url": "https://github.com/alexzhang13/rlm",
+      "description": "General plug-and-play inference library for Recursive Language Models (RLMs), supporting various sandboxes.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "baidu/Unlimited-OCR",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "classifier.dev",
+      "url": "https://classifier.dev/",
+      "description": "Fast lightweight text classification models and benchmarks.",
+      "category": "local-inference-research",
+      "tags": []
+    },
+    {
+      "name": "EricLBuehler/mistral.rs",
+      "url": "https://github.com/EricLBuehler/mistral.rs",
+      "description": "Fast, flexible LLM inference.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "FareedKhan-dev/kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "c"
+      ]
+    },
+    {
+      "name": "FlashML-org/FreeToken",
+      "url": "https://github.com/FlashML-org/FreeToken",
+      "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "local",
+        "memory"
+      ]
+    },
+    {
+      "name": "huggingface/candle",
+      "url": "https://github.com/huggingface/candle",
+      "description": "Minimalist ML framework for Rust.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "HySparse2 (arXiv)",
+      "url": "https://arxiv.org/abs/2609.26368",
+      "description": "Paper on hybrid sparse attention with two-level KV cache sharing.",
+      "category": "local-inference-research",
+      "tags": []
+    },
+    {
+      "name": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "Run GLM-5.2 (744B MoE) on a 25GB-RAM consumer machine — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "c"
+      ]
+    },
+    {
+      "name": "karpathy/llama2.c",
+      "url": "https://github.com/karpathy/llama2.c",
+      "description": "Inference Llama 2 in one file of pure C.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "c"
+      ]
+    },
+    {
+      "name": "karpathy/nanoGPT",
+      "url": "https://github.com/karpathy/nanoGPT",
+      "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "karpathy/rustbpe",
+      "url": "https://github.com/karpathy/rustbpe",
+      "description": "The missing tiktoken training code.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "rust",
+        "memory"
+      ]
+    },
+    {
+      "name": "komaksym/GPT-2.5",
+      "url": "https://github.com/komaksym/GPT-2.5",
+      "description": "Modern, improved reproduction of the prominent GPT 2 (124M).",
+      "category": "local-inference-research",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "LMCache/LMCache",
+      "url": "https://github.com/LMCache/LMCache",
+      "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "lyogavin/airllm",
+      "url": "https://github.com/lyogavin/airllm",
+      "description": "AirLLM 70B inference with single 4GB GPU.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "marcelroed/gigatoken",
+      "url": "https://github.com/marcelroed/gigatoken",
+      "description": "Language model tokenization at GB/s.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "NVIDIA/RULER",
+      "url": "https://github.com/NVIDIA/RULER",
+      "description": "This repo contains the source code for RULER: What’s the Real Context Size of Your Long-Context Language Models?",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "Prefrontal-AI/latent-sparse-attention",
+      "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+      "description": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "memory"
+      ]
+    },
+    {
+      "name": "robertknight/ocrs",
+      "url": "https://github.com/robertknight/ocrs",
+      "description": "Rust library and CLI tool for OCR (extracting text from images).",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "SGLang Fast Engine Recovery",
+      "url": "https://www.lmsys.org/blog/2026-08-21-sglang-fast-recovery",
+      "description": "LMSYS engineering post on sub-second SGLang inference restarts via weight cache.",
+      "category": "local-inference-research",
+      "tags": []
+    },
+    {
+      "name": "superlinked/sie",
+      "url": "https://github.com/superlinked/sie",
+      "description": "Open-source inference server and production cluster for all the models your agent needs.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Tiiny-AI/PowerInfer",
+      "url": "https://github.com/Tiiny-AI/PowerInfer",
+      "description": "High-speed Large Language Model Serving for Local Deployment.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "tonbistudio/turboquant-pytorch",
+      "url": "https://github.com/tonbistudio/turboquant-pytorch",
+      "description": "From-scratch PyTorch implementation of Google's TurboQuant (ICLR 2026) for LLM KV cache compression. 5x compression at 3-bit with 99.5% attention fidelity.",
+      "category": "local-inference-research",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "AUI (Apollo-1)",
+      "url": "https://www.aui.io/",
+      "description": "Neuro-symbolic AI model focused on structured reasoning and tool reliability.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "bottlecapai/ThinkingCap-Qwen3.6-27B",
+      "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen3.6-27B",
+      "description": "Open-weight model checkpoint on Hugging Face (bottlecapai/ThinkingCap-Qwen3.6-27B).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "Bytez",
+      "url": "https://bytez.com/",
+      "description": "Open-source AI model hub and inference playground.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "cactus-compute/needle",
+      "url": "https://github.com/cactus-compute/needle",
+      "description": "26m agentic model for tiny devices.",
+      "category": "models-playgrounds",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "cloudnathan5/Dory1.0-4B-GGUF",
+      "url": "https://huggingface.co/cloudnathan5/Dory1.0-4B-GGUF",
+      "description": "Open-weight model checkpoint on Hugging Face (cloudnathan5/Dory1.0-4B-GGUF).",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "description": "Web chat interface for DeepSeek reasoning and coding models.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "distilbert/distilgpt2",
+      "url": "https://huggingface.co/distilbert/distilgpt2",
+      "description": "Open-weight model checkpoint on Hugging Face (distilbert/distilgpt2).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-GGUF",
+      "url": "https://huggingface.co/GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-GGUF",
+      "description": "Open-weight model checkpoint on Hugging Face (GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-GGUF).",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "description": "Fast web prototyping environment for Gemini models and structured prompts.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "Google Gemini",
+      "url": "https://gemini.google.com/app",
+      "description": "Google's multimodal AI assistant for coding, research, and content creation.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "GroqCloud Playground",
+      "url": "https://console.groq.com/",
+      "description": "Ultra-fast LPU inference playground for open-weight LLMs.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "Kimi AI",
+      "url": "https://www.kimi.com/",
+      "description": "Moonshot AI assistant for long-context reasoning, research, and coding.",
+      "category": "models-playgrounds",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "name": "LiquidAI/LFM2.5-1.2B-Instruct",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct",
+      "description": "Open-weight model checkpoint on Hugging Face (LiquidAI/LFM2.5-1.2B-Instruct).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "LiquidAI/LFM2.5-230M",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-230M",
+      "description": "Open-weight model checkpoint on Hugging Face (LiquidAI/LFM2.5-230M).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "LiquidAI/LFM2.5-350M",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-350M",
+      "description": "Open-weight model checkpoint on Hugging Face (LiquidAI/LFM2.5-350M).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "moondream/parakeet-redux",
+      "url": "https://huggingface.co/moondream/parakeet-redux",
+      "description": "Open-weight model checkpoint on Hugging Face (moondream/parakeet-redux).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "Ollama: functiongemma",
+      "url": "https://ollama.com/library/functiongemma",
+      "description": "Local LLM runnable via `ollama run functiongemma`.",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "Ollama: granite4",
+      "url": "https://ollama.com/library/granite4",
+      "description": "Local LLM runnable via `ollama run granite4`.",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "Ollama: lfm2.5-thinking",
+      "url": "https://ollama.com/library/lfm2.5-thinking",
+      "description": "Local LLM runnable via `ollama run lfm2.5-thinking`.",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "Ollama: minicpm-v4.6",
+      "url": "https://ollama.com/library/minicpm-v4.6",
+      "description": "Local LLM runnable via `ollama run minicpm-v4.6`.",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "Ollama: smollm2",
+      "url": "https://ollama.com/library/smollm2",
+      "description": "Local LLM runnable via `ollama run smollm2`.",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "openbmb/MiniCPM5-1B-GGUF",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-1B-GGUF",
+      "description": "Open-weight model checkpoint on Hugging Face (openbmb/MiniCPM5-1B-GGUF).",
+      "category": "models-playgrounds",
+      "tags": [
+        "local"
+      ]
+    },
+    {
+      "name": "OpenSenseNova/SenseNova-Loop",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Loop",
+      "description": "Open-source repository OpenSenseNova/SenseNova-Loop.",
+      "category": "models-playgrounds",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "description": "AI-powered answer engine with live web citations and deep research.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "Pokee-Isaac 28B",
+      "url": "https://explainx.ai/blog/pokee-isaac-28b-10m-context-agentic-model-august-2026",
+      "description": "Overview of the 28B agentic model supporting 10M-token context on a single GPU.",
+      "category": "models-playgrounds",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "name": "prism-ml/Ternary-Bonsai-2-27B-mlx-2bit",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit",
+      "description": "Open-weight model checkpoint on Hugging Face (prism-ml/Ternary-Bonsai-2-27B-mlx-2bit).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "sensenova/SenseNova-Loop-9B-Preview",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B-Preview",
+      "description": "Open-weight model checkpoint on Hugging Face (sensenova/SenseNova-Loop-9B-Preview).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "description": "Open-weight model checkpoint on Hugging Face (sentence-transformers/all-MiniLM-L6-v2).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "SupraLabs/Supra2-100M-Instruct",
+      "url": "https://huggingface.co/SupraLabs/Supra2-100M-Instruct",
+      "description": "Open-weight model checkpoint on Hugging Face (SupraLabs/Supra2-100M-Instruct).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "tencent/Qwen3.8-27B-DSpine-b16",
+      "url": "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16",
+      "description": "Open-weight model checkpoint on Hugging Face (tencent/Qwen3.8-27B-DSpine-b16).",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "There's An AI For That",
+      "url": "https://theresanaiforthat.com/",
+      "description": "Large searchable directory tracking AI tools across use cases.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "Venice AI",
+      "url": "https://venice.ai/",
+      "description": "Privacy-focused AI chat and image generation platform.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "volotat/mini-AGI",
+      "url": "https://github.com/volotat/mini-AGI",
+      "description": "Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.",
+      "category": "models-playgrounds",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Z.ai",
+      "url": "https://chat.z.ai/",
+      "description": "Free AI chatbot and coding agent platform powered by GLM-5 models.",
+      "category": "models-playgrounds",
+      "tags": []
+    },
+    {
+      "name": "chroma-core/chroma",
+      "url": "https://github.com/chroma-core/chroma",
+      "description": "Search infrastructure for AI.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "Cube Core is open-source semantic layer for AI, BI and embedded analytics.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "FerresDB",
+      "url": "https://www.ferres.io/",
+      "description": "High-performance vector search database written in Rust.",
+      "category": "vector-graph-search",
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "name": "lancedb/lancedb",
+      "url": "https://github.com/lancedb/lancedb",
+      "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "meilisearch/meilisearch",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "petgraph/petgraph",
+      "url": "https://github.com/petgraph/petgraph",
+      "description": "Graph data structure library for Rust.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "quickwit-oss/tantivy",
+      "url": "https://github.com/quickwit-oss/tantivy",
+      "description": "Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "RyanCodrai/turbovec",
+      "url": "https://github.com/RyanCodrai/turbovec",
+      "description": "A vector index built on TurboQuant, written in Rust with Python bindings.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss",
+        "rust",
+        "python"
+      ]
+    },
+    {
+      "name": "surrealdb/surrealdb",
+      "url": "https://github.com/surrealdb/surrealdb",
+      "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "tree-sitter/tree-sitter-graph",
+      "url": "https://github.com/tree-sitter/tree-sitter-graph",
+      "description": "Construct graphs from parsed source code.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "tursodatabase/libsql",
+      "url": "https://github.com/tursodatabase/libsql",
+      "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "tursodatabase/turso",
+      "url": "https://github.com/tursodatabase/turso",
+      "description": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "valeriansaliou/sonic",
+      "url": "https://github.com/valeriansaliou/sonic",
+      "description": "Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM.",
+      "category": "vector-graph-search",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "ast-grep/ast-grep",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "description": "A CLI tool for code structural search, lint and rewriting. Written in Rust.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss",
+        "rust"
+      ]
+    },
+    {
+      "name": "datalab-to/marker",
+      "url": "https://github.com/datalab-to/marker",
+      "description": "Convert PDF to markdown + JSON quickly with high accuracy.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI generates a real, editable PowerPoint from any document — native shapes & animations, speaker notes voiced as audio narration, and the option to follow your own .pptx template, not slide images · by Hugo He.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "iOfficeAI/OfficeCLI",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "description": "OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss",
+        "python"
+      ]
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "PostHog/posthog",
+      "url": "https://github.com/PostHog/posthog",
+      "description": "PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss",
+        "mcp",
+        "memory"
+      ]
+    },
+    {
+      "name": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "category": "agent-dev-doc-tools",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "agentic-wallet (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/agentic-wallet",
+      "description": "Installable agent skill `agentic-wallet` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "authenticate-wallet (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/authenticate-wallet",
+      "description": "Installable agent skill `authenticate-wallet` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "backtesting-trading-strategies (jeremylongshore/tons-of-skills-marketplace)",
+      "url": "https://www.skills.sh/jeremylongshore/tons-of-skills-marketplace/backtesting-trading-strategies",
+      "description": "Installable agent skill `backtesting-trading-strategies` from `jeremylongshore/tons-of-skills-marketplace` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "binance-trading-signal (binance/binance-skills-hub)",
+      "url": "https://www.skills.sh/binance/binance-skills-hub/binance-trading-signal",
+      "description": "Installable agent skill `binance-trading-signal` from `binance/binance-skills-hub` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "dvictor357/gmgn-minicpm",
+      "url": "https://github.com/dvictor357/gmgn-minicpm",
+      "description": "Run MiniCPM5-1B on-device as a read-only GMGN crypto research agent — a local tool-calling bridge over gmgn-cli. No cloud LLM, no API cost.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "oss",
+        "local"
+      ]
+    },
+    {
+      "name": "Finance MCP Servers",
+      "url": "https://mcpservers.org/category/finance",
+      "description": "Directory of 1,200+ financial data, trading, and fintech MCP servers.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "fund (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/fund",
+      "description": "Installable agent skill `fund` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "goldmansachs/gs-quant",
+      "url": "https://github.com/goldmansachs/gs-quant",
+      "description": "gs-quant/gs_quant at master · goldmansachs/gs-quant.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "Vibe-Trading: Your Personal Trading Agent\".",
+      "category": "trading-quant-agents",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "linq-team/kalshi-agent",
+      "url": "https://github.com/linq-team/kalshi-agent",
+      "description": "A prediction market trading agent for Kalshi, accessible via iMessage. Built on Linq Blue and Claude.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "llm-trading-agent-security (affaan-m/ecc)",
+      "url": "https://www.skills.sh/affaan-m/ecc/llm-trading-agent-security",
+      "description": "Installable agent skill `llm-trading-agent-security` from `affaan-m/ecc` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "monetize-service (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/monetize-service",
+      "description": "Installable agent skill `monetize-service` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "pay-for-service (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/pay-for-service",
+      "description": "Installable agent skill `pay-for-service` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "query-onchain-data (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/query-onchain-data",
+      "description": "Installable agent skill `query-onchain-data` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "search-for-service (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/search-for-service",
+      "description": "Installable agent skill `search-for-service` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "send-usdc (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/send-usdc",
+      "description": "Installable agent skill `send-usdc` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "trade (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/trade",
+      "description": "Installable agent skill `trade` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "trading-analysis (gracefullight/stock-checker)",
+      "url": "https://www.skills.sh/gracefullight/stock-checker/trading-analysis",
+      "description": "Installable agent skill `trading-analysis` from `gracefullight/stock-checker` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "trading-signal (binance/binance-skills-hub)",
+      "url": "https://www.skills.sh/binance/binance-skills-hub/trading-signal",
+      "description": "Installable agent skill `trading-signal` from `binance/binance-skills-hub` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "tradingview-quantitative (hypier/tradingview-quantitative-skills)",
+      "url": "https://www.skills.sh/hypier/tradingview-quantitative-skills/tradingview-quantitative",
+      "description": "Installable agent skill `tradingview-quantitative` from `hypier/tradingview-quantitative-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "Unusual Whales API & MCP",
+      "url": "https://unusualwhales.com/public-api",
+      "description": "Options flow, dark pool, and stock market data API with MCP server.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "x402 (coinbase/agentic-wallet-skills)",
+      "url": "https://www.skills.sh/coinbase/agentic-wallet-skills/x402",
+      "description": "Installable agent skill `x402` from `coinbase/agentic-wallet-skills` on skills.sh.",
+      "category": "trading-quant-agents",
+      "tags": [
+        "skill"
+      ]
+    }
+  ]
+}
