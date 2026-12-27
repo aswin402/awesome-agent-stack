@@ -50,7 +50,7 @@ This document specifies the structure and validation rules enforced on [`data/re
 | `spec-driven-workflows` | 📋 | Spec-Driven Dev & Task Planning | 7 |
 | `agent-frameworks-os` | 🏗️ | Agent Frameworks, OS & Assistants | 22 |
 | `mcp-directories-sdks` | 🧭 | MCP: Directories, SDKs & Gateways | 7 |
-| `mcp-code-memory` | 🔌 | MCP: Code Intelligence, Files & Memory | 11 |
+| `mcp-code-memory` | 🔌 | MCP: Code Intelligence, Files & Memory | 12 |
 | `mcp-web-browser-search` | 🌐 | MCP: Web, Browser & Search | 7 |
 | `mcp-productivity-design` | 🧰 | MCP: Docs, Slack & Design | 5 |
 | `skills-registries` | 🗂️ | Skills: Directories & Registries | 6 |

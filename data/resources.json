@@ -3546,6 +3546,19 @@
       "tags": [
         "skill"
       ]
+    },
+    {
+      "name": "ClickHouse/loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "description": "Self-hosted MCP server that gives a team's coding agents a shared code index and call graph, plus memory linked to the code it names and flagged when that code changes.",
+      "category": "mcp-code-memory",
+      "tags": [
+        "python",
+        "mcp",
+        "local",
+        "memory",
+        "oss"
+      ]
     }
   ]
 }
