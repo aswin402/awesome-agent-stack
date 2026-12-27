@@ -21,7 +21,7 @@
   <p align="center">
     A curated directory of AI coding agent harnesses, MCP servers, SKILL.md ecosystems, memory layers, code graphs, agent browsers, sandboxes, and local inference engines.
     <br />
-    <strong>344 curated resources across 27 categories</strong>
+    <strong>345 curated resources across 27 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-agent-stack/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -56,7 +56,7 @@
         <li><a href="#spec-driven-workflows">📋 Spec-Driven Dev & Task Planning (7)</a></li>
         <li><a href="#agent-frameworks-os">🏗️ Agent Frameworks, OS & Assistants (22)</a></li>
         <li><a href="#mcp-directories-sdks">🧭 MCP: Directories, SDKs & Gateways (7)</a></li>
-        <li><a href="#mcp-code-memory">🔌 MCP: Code Intelligence, Files & Memory (11)</a></li>
+        <li><a href="#mcp-code-memory">🔌 MCP: Code Intelligence, Files & Memory (12)</a></li>
         <li><a href="#mcp-web-browser-search">🌐 MCP: Web, Browser & Search (7)</a></li>
         <li><a href="#mcp-productivity-design">🧰 MCP: Docs, Slack & Design (5)</a></li>
         <li><a href="#skills-registries">🗂️ Skills: Directories & Registries (6)</a></li>
@@ -286,6 +286,7 @@ _MCP servers for semantic code graphs, AST editing, filesystem access, and persi
 - [**0xK3vin/MegaMemory**](https://github.com/0xK3vin/MegaMemory) 🔌 🧠 📦 — Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.
 - [**aswin402/headroom-mcp**](https://github.com/aswin402/headroom-mcp) 🔌 🧠 📦 — MCP server wrapper for Headroom LLM context and tool-output compression.
 - [**ckanthony/Chisel**](https://github.com/ckanthony/Chisel) 🦀 🐍 🔌 🧩 🧠 📦 — Rust powered precision file tools for AI agents thats minimize context use: patch-based edits, kernel-enforced path confinement. Dramatically fewer tokens than naive read/write. MCP Server or embeddable, bring your own MCP (Rust, Python, Nodejs). Come with Skills.md (npx skills add ckanthony/Chisel).
+- [**ClickHouse/loom**](https://github.com/ClickHouse/loom) 🐍 🔌 🏠 🧠 📦 — Self-hosted MCP server that gives a team's coding agents a shared code index and call graph, plus memory linked to the code it names and flagged when that code changes.
 - [**DeusData/codebase-memory-mcp**](https://github.com/DeusData/codebase-memory-mcp) 🔌 🧠 📦 — High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.
 - [**Forge MCP**](https://forgemcp.dev/) 🔌 — Terminal-focused MCP server built for AI coding agents.
 - [**Jakedismo/codegraph-rust**](https://github.com/Jakedismo/codegraph-rust) 🦀 🔌 🧠 📦 — 100% Rust implementation of code graphRAG with blazing fast AST+FastML parsing, surrealDB backend and advanced agentic code analysis tools through MCP for efficient code agent context management.
